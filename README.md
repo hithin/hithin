@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @hithin
-- 👀 I’m interested in Software Test Engineer
-- 🌱 Manual and Automation Tester
+- 👀 I’m cybersecurity enthusiast 
+- 🌱 Learning & growing 
 - 📫 How to reach me ...
 
 <!---
